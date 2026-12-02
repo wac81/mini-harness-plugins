@@ -424,9 +424,9 @@
       },
       "version": "1.0.0",
       "source": {
-        "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-        "commit": "5b829a25718a9156c809403bc09d259ca87e89b7",
-        "path": ".claude/skills/ui-ux-pro-max/SKILL.md",
+        "repo": "wac81/mini-harness-plugins",
+        "commit": "bef6d3558e8dc41c846f95e1eaea7088dcffb530",
+        "path": "vendored/ui-ux-pro-max/SKILL.md",
         "sha256": "39a82568d06b2555ad248afa7dfd035ed991c5d8bd23ae53460bf955da3af967",
         "archive": {
           "repo": "wac81/mini-harness-plugins",

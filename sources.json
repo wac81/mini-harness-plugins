@@ -7,8 +7,12 @@
     "license": "MIT",
     "license_file": "LICENSE",
     "license_sha256": "31803213a789825dc419de43542381e1d570b4408cf2bcf2e8a9947a6d3fd2ab",
-    "paths": ["skills/last30days"],
-    "omit": ["assets/"]
+    "paths": [
+      "skills/last30days"
+    ],
+    "omit": [
+      "assets/"
+    ]
   },
   {
     "repo": "op7418/Humanizer-zh",
@@ -18,7 +22,9 @@
     "license": "MIT",
     "license_file": "LICENSE",
     "license_sha256": "aa00e74769e1b9d8e7fa7094dbfcca9b129a0ded6dce1cf4da050b99146d2fa7",
-    "paths": [""],
+    "paths": [
+      ""
+    ],
     "single_file": true
   },
   {
@@ -39,7 +45,12 @@
     "license": "Apache-2.0",
     "license_file": "{skill}/LICENSE.txt",
     "license_sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
-    "paths": ["skills/pptx", "skills/xlsx", "skills/pdf", "skills/docx"]
+    "paths": [
+      "skills/pptx",
+      "skills/xlsx",
+      "skills/pdf",
+      "skills/docx"
+    ]
   },
   {
     "repo": "Nutlope/hallmark",
@@ -49,17 +60,9 @@
     "license": "MIT",
     "license_file": "LICENSE",
     "license_sha256": "06088a8b94598626f27612dea42300154bf7be967c85d9d3eee4490cb056af7d",
-    "paths": ["skills/hallmark"]
-  },
-  {
-    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-    "ref": "main",
-    "category": "media",
-    "author": "Next Level Builder",
-    "license": "MIT",
-    "license_file": "LICENSE",
-    "license_sha256": "738f69dfa83db5c347c678fb9d90e560877059f0de93a327c39001bff92dc014",
-    "paths": [".claude/skills/ui-ux-pro-max"]
+    "paths": [
+      "skills/hallmark"
+    ]
   },
   {
     "repo": "jakubkrehel/skills",
@@ -88,6 +91,8 @@
     "license": "MIT",
     "license_file": "LICENSE",
     "license_sha256": "bb7e12e91fecef43024111123ff784cec6c485585561d8b552557c0173b3ed29",
-    "paths": ["skills/diagram-design"]
+    "paths": [
+      "skills/diagram-design"
+    ]
   }
 ]
