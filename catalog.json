@@ -373,6 +373,314 @@
           "commit": "6c2ac630854a0e0871275cd0921a000ec3570632"
         }
       }
+    },
+    {
+      "id": "hallmark",
+      "category": "media",
+      "author": "Together AI",
+      "license": "MIT",
+      "title": {
+        "en": "hallmark"
+      },
+      "description": {
+        "en": "Design skill for websites and new pages that look designed, not generated. Use when the user asks to build or design something new, or names Hallmark. Never use it on an existing design unless the user names Hallmark, as in `/hallmark redesign <path>`."
+      },
+      "example": {
+        "en": "Show me a practical way to use hallmark in this project."
+      },
+      "version": "1.0.0",
+      "source": {
+        "repo": "Nutlope/hallmark",
+        "commit": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+        "path": "skills/hallmark/SKILL.md",
+        "sha256": "25a1ff92d925b2389e8409f42fb8ad7e033fceca8b5d1f07ed4ca4c28da53dc3",
+        "archive": {
+          "repo": "wac81/mini-harness-plugins",
+          "path": "packages/auto/hallmark.zip",
+          "sha256": "0e65a94b236c4dbeef3db4c9820d2ea335e2ea05cfe4841fa8d7dbccdd3a94f1",
+          "commit": "b8e557cffab0251c2174618ca26c95ce31969d68"
+        }
+      }
+    },
+    {
+      "id": "ui-ux-pro-max",
+      "category": "media",
+      "author": "Next Level Builder",
+      "license": "MIT",
+      "title": {
+        "en": "ui-ux-pro-max"
+      },
+      "description": {
+        "en": "UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specific UI implementation. Searchable local data: 80 searchable styles (51 active), 194 product palettes and"
+      },
+      "example": {
+        "en": "Show me a practical way to use ui-ux-pro-max in this project."
+      },
+      "version": "1.0.0",
+      "source": {
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "commit": "5b829a25718a9156c809403bc09d259ca87e89b7",
+        "path": ".claude/skills/ui-ux-pro-max/SKILL.md",
+        "sha256": "39a82568d06b2555ad248afa7dfd035ed991c5d8bd23ae53460bf955da3af967",
+        "archive": {
+          "repo": "wac81/mini-harness-plugins",
+          "path": "packages/auto/ui-ux-pro-max.zip",
+          "sha256": "f33c63bad85df82913f29d14b764fbf898e6d4ab752195eb6412ed8cf9cab3f3",
+          "commit": "b8e557cffab0251c2174618ca26c95ce31969d68"
+        }
+      }
+    },
+    {
+      "id": "better-accessibility",
+      "category": "media",
+      "author": "Jakub Krehel",
+      "license": "MIT",
+      "title": {
+        "en": "better-accessibility"
+      },
+      "description": {
+        "en": "Reviews and fixes keyboard and focus behavior, ARIA, accessible names, forms, screen-reader announcements, motion and zoom against WCAG 2.2."
+      },
+      "example": {
+        "en": "Show me a practical way to use better-accessibility in this project."
+      },
+      "version": "1.0.0",
+      "source": {
+        "repo": "jakubkrehel/skills",
+        "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+        "path": "skills/better-accessibility/SKILL.md",
+        "sha256": "7f943812c4f3e89372fc2b094f73148dc1eb424676e8532dd57730b89016e32a",
+        "archive": {
+          "repo": "wac81/mini-harness-plugins",
+          "path": "packages/auto/better-accessibility.zip",
+          "sha256": "77f08f8cce2d6d3f7e34bd8218e22113869f3646c9ca7c950b0f1f4dd684e48e",
+          "commit": "b8e557cffab0251c2174618ca26c95ce31969d68"
+        }
+      }
+    },
+    {
+      "id": "better-colors",
+      "category": "media",
+      "author": "Jakub Krehel",
+      "license": "MIT",
+      "title": {
+        "en": "better-colors"
+      },
+      "description": {
+        "en": "Builds and checks color systems by generating palettes, naming semantic tokens, converting between formats and measuring contrast."
+      },
+      "example": {
+        "en": "Show me a practical way to use better-colors in this project."
+      },
+      "version": "1.0.0",
+      "source": {
+        "repo": "jakubkrehel/skills",
+        "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+        "path": "skills/better-colors/SKILL.md",
+        "sha256": "9337ae0216848e5fde233e6aa101c98286d8e70b967c5bd96bde08a29436b17e",
+        "archive": {
+          "repo": "wac81/mini-harness-plugins",
+          "path": "packages/auto/better-colors.zip",
+          "sha256": "9cf4ce6100bdad0351565fa99e2d9339122a68cb9204895899f5a802d0ca8d7e",
+          "commit": "b8e557cffab0251c2174618ca26c95ce31969d68"
+        }
+      }
+    },
+    {
+      "id": "better-interface",
+      "category": "media",
+      "author": "Jakub Krehel",
+      "license": "MIT",
+      "title": {
+        "en": "better-interface"
+      },
+      "description": {
+        "en": "Reviews a screen, flow or whole interface across accessibility, layout, writing, typography, color, UI polish and motion, and returns one ranked report."
+      },
+      "example": {
+        "en": "Show me a practical way to use better-interface in this project."
+      },
+      "version": "1.0.0",
+      "source": {
+        "repo": "jakubkrehel/skills",
+        "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+        "path": "skills/better-interface/SKILL.md",
+        "sha256": "e93f1b6e60337ccca0b7caaea9da7cc60ba9dd86b08f958e03b0d1defa23100c",
+        "archive": {
+          "repo": "wac81/mini-harness-plugins",
+          "path": "packages/auto/better-interface.zip",
+          "sha256": "a9e93b23242a757a02ac3774a17dce61bdcf6635169be5773002107b672fc5b1",
+          "commit": "b8e557cffab0251c2174618ca26c95ce31969d68"
+        }
+      }
+    },
+    {
+      "id": "better-layout",
+      "category": "media",
+      "author": "Jakub Krehel",
+      "license": "MIT",
+      "title": {
+        "en": "better-layout"
+      },
+      "description": {
+        "en": "Sets grouping, alignment, reading order, responsive structure and room for translated text, so a layout holds up when it is resized, translated or mirrored."
+      },
+      "example": {
+        "en": "Show me a practical way to use better-layout in this project."
+      },
+      "version": "1.0.0",
+      "source": {
+        "repo": "jakubkrehel/skills",
+        "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+        "path": "skills/better-layout/SKILL.md",
+        "sha256": "59599cf3087df9c28a1ada41532274704d16b23a1486288609b8943516d5be31",
+        "archive": {
+          "repo": "wac81/mini-harness-plugins",
+          "path": "packages/auto/better-layout.zip",
+          "sha256": "37631c639adc560199653c7ea893ac045f619e6703c29204ca66818f51fb1396",
+          "commit": "b8e557cffab0251c2174618ca26c95ce31969d68"
+        }
+      }
+    },
+    {
+      "id": "better-motion",
+      "category": "media",
+      "author": "Jakub Krehel",
+      "license": "MIT",
+      "title": {
+        "en": "better-motion"
+      },
+      "description": {
+        "en": "Decides what should animate and builds it, with exact values for duration, easing, scale and distance and recipes for enters, exits, icon swaps, shared layout animation and drag."
+      },
+      "example": {
+        "en": "Show me a practical way to use better-motion in this project."
+      },
+      "version": "1.0.0",
+      "source": {
+        "repo": "jakubkrehel/skills",
+        "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+        "path": "skills/better-motion/SKILL.md",
+        "sha256": "cb2da9e1ad468e2c3c80ec8070c0c3d1ecddd585834418cf0b45cc49e8dc82c3",
+        "archive": {
+          "repo": "wac81/mini-harness-plugins",
+          "path": "packages/auto/better-motion.zip",
+          "sha256": "2534bdba1162fc5970b91814fd366498137c29dc3c60fce050043ded7a7b41bb",
+          "commit": "b8e557cffab0251c2174618ca26c95ce31969d68"
+        }
+      }
+    },
+    {
+      "id": "better-typography",
+      "category": "media",
+      "author": "Jakub Krehel",
+      "license": "MIT",
+      "title": {
+        "en": "better-typography"
+      },
+      "description": {
+        "en": "Sets and reviews how text renders, from the type scale and spacing to font features, wrapping, truncation and punctuation."
+      },
+      "example": {
+        "en": "Show me a practical way to use better-typography in this project."
+      },
+      "version": "1.0.0",
+      "source": {
+        "repo": "jakubkrehel/skills",
+        "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+        "path": "skills/better-typography/SKILL.md",
+        "sha256": "b3ce4facc8a774baa5b456d1f1958e91bf4b12e489789ea4308a25dcdc9bf2b4",
+        "archive": {
+          "repo": "wac81/mini-harness-plugins",
+          "path": "packages/auto/better-typography.zip",
+          "sha256": "fd5809ef1123c3da7df602e83bc6d49fe7c5871fae98baaeaca9ef8030df5a86",
+          "commit": "b8e557cffab0251c2174618ca26c95ce31969d68"
+        }
+      }
+    },
+    {
+      "id": "better-ui",
+      "category": "media",
+      "author": "Jakub Krehel",
+      "license": "MIT",
+      "title": {
+        "en": "better-ui"
+      },
+      "description": {
+        "en": "Polishes surfaces and icons with exact values for border radius, optical alignment, shadows and icon states."
+      },
+      "example": {
+        "en": "Show me a practical way to use better-ui in this project."
+      },
+      "version": "1.0.0",
+      "source": {
+        "repo": "jakubkrehel/skills",
+        "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+        "path": "skills/better-ui/SKILL.md",
+        "sha256": "6e1d613ee9f8fd03cbfb9eb321252855779e88cff2c941e18f84b31f35faaff1",
+        "archive": {
+          "repo": "wac81/mini-harness-plugins",
+          "path": "packages/auto/better-ui.zip",
+          "sha256": "f2b6a263aa88d7a358e5092838e100af59cfcc8ab3f0e2d0358e8419cbaaef45",
+          "commit": "b8e557cffab0251c2174618ca26c95ce31969d68"
+        }
+      }
+    },
+    {
+      "id": "interface-review",
+      "category": "media",
+      "author": "Jakub Krehel",
+      "license": "MIT",
+      "title": {
+        "en": "interface-review"
+      },
+      "description": {
+        "en": "Reviews a branch, pull request or uncommitted change for the interface problems it introduced or regressed, across accessibility, layout, writing, typography, color, UI and motion."
+      },
+      "example": {
+        "en": "Show me a practical way to use interface-review in this project."
+      },
+      "version": "1.0.0",
+      "source": {
+        "repo": "jakubkrehel/skills",
+        "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+        "path": "skills/interface-review/SKILL.md",
+        "sha256": "57dbc1dae8b3386a4dbd8ff8b359af255af4b9d3abea905a8959544a10b8efea",
+        "archive": {
+          "repo": "wac81/mini-harness-plugins",
+          "path": "packages/auto/interface-review.zip",
+          "sha256": "3da7dfc035748758bef397edb986c411a41da63df12fe8bd06a07db8832426fb",
+          "commit": "b8e557cffab0251c2174618ca26c95ce31969d68"
+        }
+      }
+    },
+    {
+      "id": "diagram-design",
+      "category": "media",
+      "author": "Cathryn Lavery",
+      "license": "MIT",
+      "title": {
+        "en": "diagram-design"
+      },
+      "description": {
+        "en": "Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, steps, timeline, git graph, swimlane, quadrant, radar/spider, polar chart (polar/radial lollipop), loop/flywheel, nested, tree, org chart, layer stack, exploded axonometric, axonometric plan, Venn, pyramid/funnel, treemap and marimekko, unit grid, heatmap, bar a"
+      },
+      "example": {
+        "en": "Show me a practical way to use diagram-design in this project."
+      },
+      "version": "1.0.0",
+      "source": {
+        "repo": "cathrynlavery/diagram-design",
+        "commit": "8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6",
+        "path": "skills/diagram-design/SKILL.md",
+        "sha256": "51e98798ce8a627db766dd02797bbc73054c88f6117d289d866deba3c97cf41a",
+        "archive": {
+          "repo": "wac81/mini-harness-plugins",
+          "path": "packages/auto/diagram-design.zip",
+          "sha256": "1306efbeb7448b0e7aa32578c9a187d831dfec3bcd48c6db6a4f031e70d469f9",
+          "commit": "b8e557cffab0251c2174618ca26c95ce31969d68"
+        }
+      }
     }
   ]
 }
