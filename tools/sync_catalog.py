@@ -47,15 +47,33 @@ def github(path: str) -> dict:
     return json.loads(download(f"https://api.github.com/repos/{path}", 2 * 1024 * 1024, api=True))
 
 
+def ls_remote(repo: str, ref: str) -> str | None:
+    """Resolve a branch or tag through git, which has its own rate limits."""
+    output = subprocess.check_output(
+        ["git", "ls-remote", f"https://github.com/{repo}.git",
+         f"refs/heads/{ref}", f"refs/tags/{ref}^{{}}", f"refs/tags/{ref}"],
+        text=True, timeout=30,
+    )
+    found = dict(reversed(line.split("\t", 1)) for line in output.splitlines() if "\t" in line)
+    for name in (f"refs/heads/{ref}", f"refs/tags/{ref}^{{}}", f"refs/tags/{ref}"):
+        if name in found:
+            return found[name]
+    return None
+
+
 def upstream_ref(source: dict) -> tuple[str, str | None]:
     repo = source["repo"]
     ref = source["ref"]
     version = None
-    if ref == "latest-release":
-        ref = github(f"{repo}/releases/latest")["tag_name"]
-        version = ref.removeprefix("v")
-        if not VERSION.fullmatch(version):
-            raise ValueError("latest release does not have a stable version tag")
+    if ref != "latest-release":
+        sha = ls_remote(repo, ref) or ""
+        if not SHA.fullmatch(sha):
+            raise ValueError("invalid upstream commit")
+        return sha, version
+    ref = github(f"{repo}/releases/latest")["tag_name"]
+    version = ref.removeprefix("v")
+    if not VERSION.fullmatch(version):
+        raise ValueError("latest release does not have a stable version tag")
     sha = github(f"{repo}/commits/{quote(ref, safe='')}")["sha"]
     if not SHA.fullmatch(sha):
         raise ValueError("invalid upstream commit")
@@ -260,10 +278,15 @@ def publish(catalogue: dict, updates: list) -> None:
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--write", action="store_true", help="commit the auto-published entries locally")
+    parser.add_argument("--repo", action="append", default=[],
+                        help="only sync the named upstream repo (repeatable)")
     args = parser.parse_args()
     if args.write and git("status", "--porcelain"):
         raise SystemExit("Publishing requires a clean registry checkout")
     sources = json.loads((ROOT / "sources.json").read_bytes())
+    if args.repo:
+        wanted = {repo.casefold() for repo in args.repo}
+        sources = [source for source in sources if source["repo"].casefold() in wanted]
     entries = json.loads((ROOT / "catalog.json").read_bytes())["plugins"]
     catalogue = {entry["id"]: entry for entry in entries}
     updates = discover(sources, catalogue)

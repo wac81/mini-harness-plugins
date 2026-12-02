@@ -40,5 +40,54 @@
     "license_file": "{skill}/LICENSE.txt",
     "license_sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
     "paths": ["skills/pptx", "skills/xlsx", "skills/pdf", "skills/docx"]
+  },
+  {
+    "repo": "Nutlope/hallmark",
+    "ref": "main",
+    "category": "media",
+    "author": "Together AI",
+    "license": "MIT",
+    "license_file": "LICENSE",
+    "license_sha256": "06088a8b94598626f27612dea42300154bf7be967c85d9d3eee4490cb056af7d",
+    "paths": ["skills/hallmark"]
+  },
+  {
+    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "ref": "main",
+    "category": "media",
+    "author": "Next Level Builder",
+    "license": "MIT",
+    "license_file": "LICENSE",
+    "license_sha256": "738f69dfa83db5c347c678fb9d90e560877059f0de93a327c39001bff92dc014",
+    "paths": [".claude/skills/ui-ux-pro-max"]
+  },
+  {
+    "repo": "jakubkrehel/skills",
+    "ref": "main",
+    "category": "media",
+    "author": "Jakub Krehel",
+    "license": "MIT",
+    "license_file": "LICENSE",
+    "license_sha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
+    "paths": [
+      "skills/better-accessibility",
+      "skills/better-colors",
+      "skills/better-interface",
+      "skills/better-layout",
+      "skills/better-motion",
+      "skills/better-typography",
+      "skills/better-ui",
+      "skills/interface-review"
+    ]
+  },
+  {
+    "repo": "cathrynlavery/diagram-design",
+    "ref": "main",
+    "category": "media",
+    "author": "Cathryn Lavery",
+    "license": "MIT",
+    "license_file": "LICENSE",
+    "license_sha256": "bb7e12e91fecef43024111123ff784cec6c485585561d8b552557c0173b3ed29",
+    "paths": ["skills/diagram-design"]
   }
 ]
