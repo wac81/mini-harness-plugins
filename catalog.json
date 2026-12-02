@@ -380,13 +380,16 @@
       "author": "Together AI",
       "license": "MIT",
       "title": {
-        "en": "hallmark"
+        "en": "Hallmark",
+        "zh": "Hallmark · 反 AI 味网页设计"
       },
       "description": {
-        "en": "Design skill for websites and new pages that look designed, not generated. Use when the user asks to build or design something new, or names Hallmark. Never use it on an existing design unless the user names Hallmark, as in `/hallmark redesign <path>`."
+        "en": "Design websites and new pages that look deliberately made, not generated: 50 theme materials, a hard visual floor, sloplint checks and redesign/audit.",
+        "zh": "为网站和新页面提供审美方向：50 套主题材质、硬性视觉底线、真实浏览器 sloplint 检查，以及改版与审查流程。"
       },
       "example": {
-        "en": "Show me a practical way to use hallmark in this project."
+        "en": "Design a SaaS landing page that does not look AI-generated; pick a Hallmark material and direction first.",
+        "zh": "做一个不像 AI 生成的 SaaS 落地页，先按 Hallmark 选材质和方向。"
       },
       "version": "1.0.0",
       "source": {
@@ -408,13 +411,16 @@
       "author": "Next Level Builder",
       "license": "MIT",
       "title": {
-        "en": "ui-ux-pro-max"
+        "en": "UI/UX Pro Max",
+        "zh": "UI/UX Pro Max · 设计智能库"
       },
       "description": {
-        "en": "UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specific UI implementation. Searchable local data: 80 searchable styles (51 active), 194 product palettes and"
+        "en": "Searchable UI/UX intelligence: 80 styles, 194 product palettes, 74 font pairings, 141 UX rules, icons, motion presets, charts and 23 stack guides.",
+        "zh": "可检索的 UI/UX 设计库：80 种风格、194 套产品配色、74 组字体搭配、141 条 UX 规则，以及图标、动效、图表和 23 个技术栈指南。"
       },
       "example": {
-        "en": "Show me a practical way to use ui-ux-pro-max in this project."
+        "en": "Choose a color system, font pairing and chart style for a fintech dashboard, and explain the trade-offs.",
+        "zh": "给一个 fintech 仪表盘选配色、字体和图表风格，并说明取舍。"
       },
       "version": "1.0.0",
       "source": {
@@ -436,13 +442,16 @@
       "author": "Jakub Krehel",
       "license": "MIT",
       "title": {
-        "en": "better-accessibility"
+        "en": "Better Accessibility",
+        "zh": "Better Accessibility · 无障碍审查"
       },
       "description": {
-        "en": "Reviews and fixes keyboard and focus behavior, ARIA, accessible names, forms, screen-reader announcements, motion and zoom against WCAG 2.2."
+        "en": "Review and fix keyboard and focus behavior, ARIA, accessible names, forms, screen-reader output, motion and zoom against WCAG 2.2.",
+        "zh": "按 WCAG 2.2 检查并修复键盘与焦点、ARIA、可访问名称、表单、屏幕阅读器播报、动效和缩放问题。"
       },
       "example": {
-        "en": "Show me a practical way to use better-accessibility in this project."
+        "en": "Review this form's keyboard flow and screen-reader output, citing the WCAG criteria it breaks.",
+        "zh": "审查这个表单的键盘操作和屏幕阅读器体验，按 WCAG 条款列出问题。"
       },
       "version": "1.0.0",
       "source": {
@@ -464,13 +473,16 @@
       "author": "Jakub Krehel",
       "license": "MIT",
       "title": {
-        "en": "better-colors"
+        "en": "Better Colors",
+        "zh": "Better Colors · 配色系统"
       },
       "description": {
-        "en": "Builds and checks color systems by generating palettes, naming semantic tokens, converting between formats and measuring contrast."
+        "en": "Build and audit color systems: generate ramps, name semantic tokens, convert formats and measure rendered contrast.",
+        "zh": "建立并审查配色系统：生成色阶、命名语义 token、转换颜色格式并测量实际对比度。"
       },
       "example": {
-        "en": "Show me a practical way to use better-colors in this project."
+        "en": "Turn these brand colors into semantic tokens and check body-text contrast.",
+        "zh": "把这套品牌色整理成语义 token，并检查正文对比度。"
       },
       "version": "1.0.0",
       "source": {
@@ -492,13 +504,16 @@
       "author": "Jakub Krehel",
       "license": "MIT",
       "title": {
-        "en": "better-interface"
+        "en": "Better Interface",
+        "zh": "Better Interface · 界面总审"
       },
       "description": {
-        "en": "Reviews a screen, flow or whole interface across accessibility, layout, writing, typography, color, UI polish and motion, and returns one ranked report."
+        "en": "Review one screen, flow or interface across accessibility, layout, writing, typography, color, UI polish and motion; return one ranked report.",
+        "zh": "跨无障碍、布局、文案、排版、颜色、UI 细节和动效审查一个界面，输出一份按优先级排序的报告。"
       },
       "example": {
-        "en": "Show me a practical way to use better-interface in this project."
+        "en": "Review this settings screen and return a prioritized list of fixes.",
+        "zh": "审查这个设置页，给出按优先级排序的改进清单。"
       },
       "version": "1.0.0",
       "source": {
@@ -520,13 +535,16 @@
       "author": "Jakub Krehel",
       "license": "MIT",
       "title": {
-        "en": "better-layout"
+        "en": "Better Layout",
+        "zh": "Better Layout · 布局与间距"
       },
       "description": {
-        "en": "Sets grouping, alignment, reading order, responsive structure and room for translated text, so a layout holds up when it is resized, translated or mirrored."
+        "en": "Set grouping, alignment, reading order, responsive structure and RTL room so a layout holds up when resized, translated or mirrored.",
+        "zh": "处理分组、对齐、阅读顺序、响应式结构和 RTL 留白，让布局在缩放、翻译和镜像后仍然成立。"
       },
       "example": {
-        "en": "Show me a practical way to use better-layout in this project."
+        "en": "Check this page's grouping, spacing rhythm, alignment and responsive behavior.",
+        "zh": "检查这个页面的分组、间距节奏、对齐和响应式表现。"
       },
       "version": "1.0.0",
       "source": {
@@ -548,13 +566,16 @@
       "author": "Jakub Krehel",
       "license": "MIT",
       "title": {
-        "en": "better-motion"
+        "en": "Better Motion",
+        "zh": "Better Motion · 交互动效"
       },
       "description": {
-        "en": "Decides what should animate and builds it, with exact values for duration, easing, scale and distance and recipes for enters, exits, icon swaps, shared layout animation and drag."
+        "en": "Decide what should animate, with exact durations, easings, scale and distance for enters, exits, icon swaps, shared layout and drag.",
+        "zh": "决定什么该动，并给出进入退出、图标切换、共享布局和拖拽的时长、缓动、缩放与距离精确值。"
       },
       "example": {
-        "en": "Show me a practical way to use better-motion in this project."
+        "en": "Design restrained hover and entrance motion for these cards and buttons.",
+        "zh": "给这组卡片和按钮设计一套克制的悬停与进入动效。"
       },
       "version": "1.0.0",
       "source": {
@@ -576,13 +597,16 @@
       "author": "Jakub Krehel",
       "license": "MIT",
       "title": {
-        "en": "better-typography"
+        "en": "Better Typography",
+        "zh": "Better Typography · 排版"
       },
       "description": {
-        "en": "Sets and reviews how text renders, from the type scale and spacing to font features, wrapping, truncation and punctuation."
+        "en": "Set and review the type scale, line height, weights, letter spacing, font features, wrapping, truncation and punctuation.",
+        "zh": "设置并审查字号阶梯、行高、字重、字距、字体特性、换行、截断和标点。"
       },
       "example": {
-        "en": "Show me a practical way to use better-typography in this project."
+        "en": "Check this page's type scale, line height and Chinese line breaking.",
+        "zh": "检查这个页面的字号阶梯、行高和中文换行。"
       },
       "version": "1.0.0",
       "source": {
@@ -604,13 +628,16 @@
       "author": "Jakub Krehel",
       "license": "MIT",
       "title": {
-        "en": "better-ui"
+        "en": "Better UI",
+        "zh": "Better UI · 表面与图标打磨"
       },
       "description": {
-        "en": "Polishes surfaces and icons with exact values for border radius, optical alignment, shadows and icon states."
+        "en": "Polish surfaces and icons with exact values for border radius, optical alignment, shadows and icon states.",
+        "zh": "用精确值打磨圆角、光学对齐、阴影和图标状态，提升界面质感。"
       },
       "example": {
-        "en": "Show me a practical way to use better-ui in this project."
+        "en": "Polish these cards' radii, shadows and icon alignment.",
+        "zh": "打磨这组卡片的圆角、阴影和图标对齐。"
       },
       "version": "1.0.0",
       "source": {
@@ -632,13 +659,16 @@
       "author": "Jakub Krehel",
       "license": "MIT",
       "title": {
-        "en": "interface-review"
+        "en": "Interface Review",
+        "zh": "Interface Review · 改动审查"
       },
       "description": {
-        "en": "Reviews a branch, pull request or uncommitted change for the interface problems it introduced or regressed, across accessibility, layout, writing, typography, color, UI and motion."
+        "en": "Review a branch, PR or uncommitted change for interface problems it introduced or regressed, across accessibility, layout, writing, typography, color, UI and motion.",
+        "zh": "审查分支、PR 或未提交改动引入或加重的界面问题，覆盖无障碍、布局、文案、排版、颜色、UI 和动效。"
       },
       "example": {
-        "en": "Show me a practical way to use interface-review in this project."
+        "en": "Review the UI changes on this branch and report only what this change introduced or regressed.",
+        "zh": "审查当前分支的 UI 改动，只报告这次改动引入或加重的问题。"
       },
       "version": "1.0.0",
       "source": {
@@ -660,13 +690,16 @@
       "author": "Cathryn Lavery",
       "license": "MIT",
       "title": {
-        "en": "diagram-design"
+        "en": "Diagram Design",
+        "zh": "Diagram Design · 出版级图表"
       },
       "description": {
-        "en": "Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, steps, timeline, git graph, swimlane, quadrant, radar/spider, polar chart (polar/radial lollipop), loop/flywheel, nested, tree, org chart, layer stack, exploded axonometric, axonometric plan, Venn, pyramid/funnel, treemap and marimekko, unit grid, heatmap, bar a"
+        "en": "Create branded architecture, flow, sequence, ER, timeline and 49 other diagram types as self-contained HTML/SVG, with drawio, Mermaid, Excalidraw and PlantUML import.",
+        "zh": "把架构、流程、时序、ER、时间线等 54 类关系画成自包含 HTML/SVG，支持 drawio、Mermaid、Excalidraw 和 PlantUML 导入。"
       },
       "example": {
-        "en": "Show me a practical way to use diagram-design in this project."
+        "en": "Turn this order flow into a publication-quality sequence diagram as an HTML file.",
+        "zh": "把这段订单流程画成一张出版级时序图，输出 HTML。"
       },
       "version": "1.0.0",
       "source": {
