@@ -714,6 +714,223 @@
           "commit": "b8e557cffab0251c2174618ca26c95ce31969d68"
         }
       }
+    },
+    {
+      "id": "chinese-novelist",
+      "category": "writing",
+      "author": "wac81 / tance-mang / PenglongHuang",
+      "license": "MIT",
+      "title": {
+        "zh": "中文小说创作 · 整本长篇",
+        "en": "Chinese Novelist"
+      },
+      "description": {
+        "zh": "从零写整本中文小说：三层问答定题材、主角与冲突，确认大纲后分章创作，支持中断续写与自动校验。",
+        "en": "Write a full Chinese novel from scratch: a three-layer Q&A fixes genre, protagonist, and conflict; confirm the outline, then draft chapter by chapter with resume and checks."
+      },
+      "example": {
+        "zh": "写一本都市悬疑长篇，主角是失眠的刑警。先做三层问答，再给我大纲。",
+        "en": "Write an urban mystery novel about an insomniac detective. Start with the three-layer Q&A, then give me the outline."
+      },
+      "version": "1.0.0",
+      "source": {
+        "repo": "wac81/mini-harness-writing-skills",
+        "commit": "22e368c46b6d0f12c5d1260f1758e4a32864b4d7",
+        "path": "skills/chinese-novelist/SKILL.md",
+        "sha256": "9889749d31728c0671c1e06cbce32ef2f410ae6db024d7d88f00933f3ac8ab4c",
+        "archive": {
+          "repo": "wac81/mini-harness-writing-skills",
+          "commit": "22e368c46b6d0f12c5d1260f1758e4a32864b4d7",
+          "path": "packages/chinese-novelist.zip",
+          "sha256": "2e65c479865ebc6e8b4f21d4e0dd6abe3bef789cd081646539a2924c0e2b0982"
+        }
+      }
+    },
+    {
+      "id": "novel-outline",
+      "category": "writing",
+      "author": "wac81 / tance-mang / PenglongHuang",
+      "license": "MIT",
+      "title": {
+        "zh": "小说大纲 · 卷纲与细纲",
+        "en": "Novel Outline"
+      },
+      "description": {
+        "zh": "写小说大纲、卷纲、章节细纲：主线支线、伏笔埋收、剧情节奏，从整本架构到单章细纲分层产出。",
+        "en": "Build novel outlines at book, volume, and chapter level, with subplots, foreshadowing payoffs, and pacing."
+      },
+      "example": {
+        "zh": "把“雨夜信封”这个开局扩成全书大纲和前三章细纲。",
+        "en": "Turn the 'envelope in the rain' opening into a book outline and detailed beats for the first three chapters."
+      },
+      "version": "1.0.0",
+      "source": {
+        "repo": "wac81/mini-harness-writing-skills",
+        "commit": "22e368c46b6d0f12c5d1260f1758e4a32864b4d7",
+        "path": "skills/novel-outline/SKILL.md",
+        "sha256": "fb5f4fd0a15ab1794b064c67613550d6dc99f7e948bcb50b2a77da071cfdaff3",
+        "archive": {
+          "repo": "wac81/mini-harness-writing-skills",
+          "commit": "22e368c46b6d0f12c5d1260f1758e4a32864b4d7",
+          "path": "packages/novel-outline.zip",
+          "sha256": "ddccfe83c2cb39fa87845d1e585923723bb3d770e77a2671e7e059b9f7480c1d"
+        }
+      }
+    },
+    {
+      "id": "novel-expand",
+      "category": "writing",
+      "author": "wac81 / tance-mang / PenglongHuang",
+      "license": "MIT",
+      "title": {
+        "zh": "小说正文扩写",
+        "en": "Novel Chapter Drafting"
+      },
+      "description": {
+        "zh": "把大纲或章纲写成正文，扩写/续写一章；控制字数、节奏、爽点与章尾钩，保持人设和伏笔连贯。",
+        "en": "Turn an outline or chapter beat into prose, expand or continue a chapter, and control length, pacing, payoff, and the closing hook."
+      },
+      "example": {
+        "zh": "按这份第三章细纲写 2500 字正文，结尾留钩子。",
+        "en": "Write a 2,500-character chapter from these beats for chapter three, ending on a hook."
+      },
+      "version": "1.0.0",
+      "source": {
+        "repo": "wac81/mini-harness-writing-skills",
+        "commit": "22e368c46b6d0f12c5d1260f1758e4a32864b4d7",
+        "path": "skills/novel-expand/SKILL.md",
+        "sha256": "75665f0170d78bf41131efb6ae8c573f7788a54c9935eccf8b6c691fa96b4b34",
+        "archive": {
+          "repo": "wac81/mini-harness-writing-skills",
+          "commit": "22e368c46b6d0f12c5d1260f1758e4a32864b4d7",
+          "path": "packages/novel-expand.zip",
+          "sha256": "3d76f7286725fe43537728b4f9dbd29f96f9522e9709bd9067e3c6a88a8aef55"
+        }
+      }
+    },
+    {
+      "id": "novel-cowrite",
+      "category": "writing",
+      "author": "wac81 / tance-mang / PenglongHuang",
+      "license": "MIT",
+      "title": {
+        "zh": "人机共写 · 情节走向选择",
+        "en": "Co-write with Plot Choices"
+      },
+      "description": {
+        "zh": "人机共写与情节走向选择：卡在下一段时给 2–3 个走向让你挑，或你定目标/冲突/情绪，AI 出多版供选。",
+        "en": "Human-in-the-loop co-writing: get two or three plot directions to choose from, or set goal/conflict/emotion and receive multiple drafts."
+      },
+      "example": {
+        "zh": "主角在雨夜发现信封，我卡住了。给我三个情节走向，标明代价和读感。",
+        "en": "My protagonist finds an envelope in the rain and I'm stuck. Give me three plot directions with costs and reading feel."
+      },
+      "version": "1.0.0",
+      "source": {
+        "repo": "wac81/mini-harness-writing-skills",
+        "commit": "22e368c46b6d0f12c5d1260f1758e4a32864b4d7",
+        "path": "skills/novel-cowrite/SKILL.md",
+        "sha256": "870bfcc3010fef79608f5ae13981259cd0025b5cc7b7357585e9a98b138b7003",
+        "archive": {
+          "repo": "wac81/mini-harness-writing-skills",
+          "commit": "22e368c46b6d0f12c5d1260f1758e4a32864b4d7",
+          "path": "packages/novel-cowrite.zip",
+          "sha256": "ec7ae83a2b7f08916ff760561c9258b643c754a0af1166e7c91eda40eabb3254"
+        }
+      }
+    },
+    {
+      "id": "novel-deslop",
+      "category": "writing",
+      "author": "wac81 / tance-mang / PenglongHuang",
+      "license": "MIT",
+      "title": {
+        "zh": "去 AI 味 · 表面改写",
+        "en": "De-AI Prose (Surface)"
+      },
+      "description": {
+        "zh": "去表面 AI 味：改排比、空泛修辞、翻译腔、极端词、标点与符号，把 AI 稿改成真人手感。",
+        "en": "Remove surface AI tells: piled-up parallelism, empty rhetoric, translationese, extreme modifiers, and punctuation quirks."
+      },
+      "example": {
+        "zh": "把下面这段改得不像 AI，剧情和人物不要改。",
+        "en": "Rewrite this passage so it no longer reads like AI; keep the plot and characters unchanged."
+      },
+      "version": "1.0.0",
+      "source": {
+        "repo": "wac81/mini-harness-writing-skills",
+        "commit": "22e368c46b6d0f12c5d1260f1758e4a32864b4d7",
+        "path": "skills/novel-deslop/SKILL.md",
+        "sha256": "0ee4b6db8c32ebb3311313a48065313695b628056516bbc38506670de34c0352",
+        "archive": {
+          "repo": "wac81/mini-harness-writing-skills",
+          "commit": "22e368c46b6d0f12c5d1260f1758e4a32864b4d7",
+          "path": "packages/novel-deslop.zip",
+          "sha256": "06807598e610fc4cebbda0a3bc993a94d0e1e4df6a75862cceb8188a0d8b1b88"
+        }
+      }
+    },
+    {
+      "id": "novel-aidetect",
+      "category": "writing",
+      "author": "wac81 / tance-mang / PenglongHuang",
+      "license": "MIT",
+      "title": {
+        "zh": "AI 味量化检测",
+        "en": "AI-Flavor Detector"
+      },
+      "description": {
+        "zh": "去 AI 味前先量化：AI 味指数 0–10，定位比喻密度、连续同句式、句长、情绪词等扣分句段，只诊断不改稿。",
+        "en": "Measure AI-ness before editing: a 0–10 score plus the exact sentences losing points for metaphor density, repeated syntax, sentence rhythm, and emotion words."
+      },
+      "example": {
+        "zh": "给这章打个 AI 味分，指出最该先改的三处。",
+        "en": "Score this chapter for AI-ness and point out the three worst sentences to fix first."
+      },
+      "version": "1.0.0",
+      "source": {
+        "repo": "wac81/mini-harness-writing-skills",
+        "commit": "22e368c46b6d0f12c5d1260f1758e4a32864b4d7",
+        "path": "skills/novel-aidetect/SKILL.md",
+        "sha256": "f19e1bc9d073706c3f02fb563028b1cd5a96515cb575a3babd225dab5f230c32",
+        "archive": {
+          "repo": "wac81/mini-harness-writing-skills",
+          "commit": "22e368c46b6d0f12c5d1260f1758e4a32864b4d7",
+          "path": "packages/novel-aidetect.zip",
+          "sha256": "5d564fa5b365d29601e54df390a8a5fb6124a4d1ad7bcb9ec836c0e1f10b10ee"
+        }
+      }
+    },
+    {
+      "id": "novel-human",
+      "category": "writing",
+      "author": "wac81 / tance-mang / PenglongHuang",
+      "license": "MIT",
+      "title": {
+        "zh": "去 AI 味 · 深层人味",
+        "en": "De-AI Prose (Deep)"
+      },
+      "description": {
+        "zh": "去深层 AI 味：加人味/失控感——非理性选择、情绪不闭合、私心与留白，治正文“像说明书”。",
+        "en": "Fix deep AI-ness: add human texture through irrational choices, unresolved emotion, bias, and deliberate gaps."
+      },
+      "example": {
+        "zh": "这段读着像说明书。加点失控感和不闭合的情绪，别改主线。",
+        "en": "This reads like a manual. Add some loss of control and unresolved emotion without changing the main plot."
+      },
+      "version": "1.0.0",
+      "source": {
+        "repo": "wac81/mini-harness-writing-skills",
+        "commit": "22e368c46b6d0f12c5d1260f1758e4a32864b4d7",
+        "path": "skills/novel-human/SKILL.md",
+        "sha256": "a1ed60be0a4ece99c3182bada29fe6a6eb66ca43bd14eb24f83b0e9365e4dd7d",
+        "archive": {
+          "repo": "wac81/mini-harness-writing-skills",
+          "commit": "22e368c46b6d0f12c5d1260f1758e4a32864b4d7",
+          "path": "packages/novel-human.zip",
+          "sha256": "6056f69c4133d27b902e8102ee031995676743b75ea9dcaf4017ba9f343df700"
+        }
+      }
     }
   ]
 }
