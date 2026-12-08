@@ -546,17 +546,17 @@
         "en": "Check this page's grouping, spacing rhythm, alignment and responsive behavior.",
         "zh": "检查这个页面的分组、间距节奏、对齐和响应式表现。"
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "source": {
         "repo": "jakubkrehel/skills",
-        "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+        "commit": "102958398bc713f27ac352d84c0d3efce0544e95",
         "path": "skills/better-layout/SKILL.md",
-        "sha256": "59599cf3087df9c28a1ada41532274704d16b23a1486288609b8943516d5be31",
+        "sha256": "65cd41955e7226b4b727a739e79104101a4e5c11971be17be75a589192382583",
         "archive": {
           "repo": "wac81/mini-harness-plugins",
           "path": "packages/auto/better-layout.zip",
-          "sha256": "37631c639adc560199653c7ea893ac045f619e6703c29204ca66818f51fb1396",
-          "commit": "b8e557cffab0251c2174618ca26c95ce31969d68"
+          "sha256": "614acb44ce27d20cf675246b5053c242c186d0f4fb12f03df0703c7a057fcfee",
+          "commit": "11716cbfdc8b32932b43e774bc6baecd8e491512"
         }
       }
     },
@@ -701,17 +701,17 @@
         "en": "Turn this order flow into a publication-quality sequence diagram as an HTML file.",
         "zh": "把这段订单流程画成一张出版级时序图，输出 HTML。"
       },
-      "version": "1.0.2",
+      "version": "1.0.3",
       "source": {
         "repo": "cathrynlavery/diagram-design",
-        "commit": "bba73a8115d619bf7b48256b1bf81d5351f26463",
+        "commit": "6b8ce869315da52c66f9b396fdaeeb0792281949",
         "path": "skills/diagram-design/SKILL.md",
         "sha256": "dde0f36f05c0c1d9c3b46dce462086ac11d0790a18b6fa0162ae05d2f216357e",
         "archive": {
           "repo": "wac81/mini-harness-plugins",
           "path": "packages/auto/diagram-design.zip",
-          "sha256": "2f27c2acac5ecb1e4f2119c3d121afec5f2609ed5d10fcebfabc02ea91d10614",
-          "commit": "08d7ee925edcfd65a4dc5ae7bc361a717ff0a06e"
+          "sha256": "3f2a5e1a40d7ac1cb8b841457d294817aa732ec84c0a632dfab725506f9d4da9",
+          "commit": "11716cbfdc8b32932b43e774bc6baecd8e491512"
         }
       }
     },
