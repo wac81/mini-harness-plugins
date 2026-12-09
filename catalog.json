@@ -453,17 +453,17 @@
         "en": "Review this form's keyboard flow and screen-reader output, citing the WCAG criteria it breaks.",
         "zh": "审查这个表单的键盘操作和屏幕阅读器体验，按 WCAG 条款列出问题。"
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "source": {
         "repo": "jakubkrehel/skills",
-        "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+        "commit": "185cb53a3035d48212cb9b553770400c89e249f3",
         "path": "skills/better-accessibility/SKILL.md",
-        "sha256": "7f943812c4f3e89372fc2b094f73148dc1eb424676e8532dd57730b89016e32a",
+        "sha256": "7a54415df28dccfc8bfe6f3fc703738e51e41385fb6027595feae5a0513ffb76",
         "archive": {
           "repo": "wac81/mini-harness-plugins",
           "path": "packages/auto/better-accessibility.zip",
-          "sha256": "77f08f8cce2d6d3f7e34bd8218e22113869f3646c9ca7c950b0f1f4dd684e48e",
-          "commit": "b8e557cffab0251c2174618ca26c95ce31969d68"
+          "sha256": "8f431e528e1993af2c0ad203b9e1648d0f9466f327dc704fdc50ca380eff8405",
+          "commit": "4e0acb2f169c2ba5b73ce219e88341b44d71056a"
         }
       }
     },
@@ -701,17 +701,17 @@
         "en": "Turn this order flow into a publication-quality sequence diagram as an HTML file.",
         "zh": "把这段订单流程画成一张出版级时序图，输出 HTML。"
       },
-      "version": "1.0.3",
+      "version": "1.0.4",
       "source": {
         "repo": "cathrynlavery/diagram-design",
-        "commit": "6b8ce869315da52c66f9b396fdaeeb0792281949",
+        "commit": "28471cd234817497e551aac4bbbdd4120ea800ef",
         "path": "skills/diagram-design/SKILL.md",
-        "sha256": "dde0f36f05c0c1d9c3b46dce462086ac11d0790a18b6fa0162ae05d2f216357e",
+        "sha256": "4442bacbc29c60a2b5ef1c831f5109bbceee7238db79d016467112a6eaf6e640",
         "archive": {
           "repo": "wac81/mini-harness-plugins",
           "path": "packages/auto/diagram-design.zip",
-          "sha256": "3f2a5e1a40d7ac1cb8b841457d294817aa732ec84c0a632dfab725506f9d4da9",
-          "commit": "11716cbfdc8b32932b43e774bc6baecd8e491512"
+          "sha256": "efd52d7ba9423318bee4cef4c57ac7c2ed9c55974f519f9a2bcb65a2739f8957",
+          "commit": "4e0acb2f169c2ba5b73ce219e88341b44d71056a"
         }
       }
     },
