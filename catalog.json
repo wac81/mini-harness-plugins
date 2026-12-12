@@ -453,17 +453,17 @@
         "en": "Review this form's keyboard flow and screen-reader output, citing the WCAG criteria it breaks.",
         "zh": "审查这个表单的键盘操作和屏幕阅读器体验，按 WCAG 条款列出问题。"
       },
-      "version": "1.0.1",
+      "version": "1.0.2",
       "source": {
         "repo": "jakubkrehel/skills",
-        "commit": "185cb53a3035d48212cb9b553770400c89e249f3",
+        "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
         "path": "skills/better-accessibility/SKILL.md",
-        "sha256": "7a54415df28dccfc8bfe6f3fc703738e51e41385fb6027595feae5a0513ffb76",
+        "sha256": "61e2d7a619c3f9dcc8377fff0b7a4052e96e9e1307b75af0343f6da6105a2602",
         "archive": {
           "repo": "wac81/mini-harness-plugins",
           "path": "packages/auto/better-accessibility.zip",
-          "sha256": "8f431e528e1993af2c0ad203b9e1648d0f9466f327dc704fdc50ca380eff8405",
-          "commit": "4e0acb2f169c2ba5b73ce219e88341b44d71056a"
+          "sha256": "8846d5510594efa087e3d1cd52987cff96d02e22cd72aa2827bd4db70ebdd3b6",
+          "commit": "f85821f92cb2b81434c92fee987f01ac00a0fd81"
         }
       }
     },
@@ -484,17 +484,17 @@
         "en": "Turn these brand colors into semantic tokens and check body-text contrast.",
         "zh": "把这套品牌色整理成语义 token，并检查正文对比度。"
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "source": {
         "repo": "jakubkrehel/skills",
-        "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+        "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
         "path": "skills/better-colors/SKILL.md",
-        "sha256": "9337ae0216848e5fde233e6aa101c98286d8e70b967c5bd96bde08a29436b17e",
+        "sha256": "2cf6ea56e3dd6acae58f4d87c738ef1c636d37cc49e74544da5995f15c9f2889",
         "archive": {
           "repo": "wac81/mini-harness-plugins",
           "path": "packages/auto/better-colors.zip",
-          "sha256": "9cf4ce6100bdad0351565fa99e2d9339122a68cb9204895899f5a802d0ca8d7e",
-          "commit": "b8e557cffab0251c2174618ca26c95ce31969d68"
+          "sha256": "758d623d2bdf6e9147ec55d3fef5243d8c9ce87f81c42fb764cf827d84db6973",
+          "commit": "f85821f92cb2b81434c92fee987f01ac00a0fd81"
         }
       }
     },
@@ -515,17 +515,17 @@
         "en": "Review this settings screen and return a prioritized list of fixes.",
         "zh": "审查这个设置页，给出按优先级排序的改进清单。"
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "source": {
         "repo": "jakubkrehel/skills",
-        "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+        "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
         "path": "skills/better-interface/SKILL.md",
-        "sha256": "e93f1b6e60337ccca0b7caaea9da7cc60ba9dd86b08f958e03b0d1defa23100c",
+        "sha256": "a2a33cad3cd3d9192fcf959a83af09d933f468e166825d8b9ea99f05e6e27120",
         "archive": {
           "repo": "wac81/mini-harness-plugins",
           "path": "packages/auto/better-interface.zip",
-          "sha256": "a9e93b23242a757a02ac3774a17dce61bdcf6635169be5773002107b672fc5b1",
-          "commit": "b8e557cffab0251c2174618ca26c95ce31969d68"
+          "sha256": "da25b59b47b7f0b4adc1e823ce759deb441d7c722c739cf89c4e8a70b72b0091",
+          "commit": "f85821f92cb2b81434c92fee987f01ac00a0fd81"
         }
       }
     },
@@ -546,17 +546,17 @@
         "en": "Check this page's grouping, spacing rhythm, alignment and responsive behavior.",
         "zh": "检查这个页面的分组、间距节奏、对齐和响应式表现。"
       },
-      "version": "1.0.1",
+      "version": "1.0.2",
       "source": {
         "repo": "jakubkrehel/skills",
-        "commit": "102958398bc713f27ac352d84c0d3efce0544e95",
+        "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
         "path": "skills/better-layout/SKILL.md",
-        "sha256": "65cd41955e7226b4b727a739e79104101a4e5c11971be17be75a589192382583",
+        "sha256": "1678ef28c62e5d915fc216f318d629ca48cc213be24e3adad0a56ce25625506e",
         "archive": {
           "repo": "wac81/mini-harness-plugins",
           "path": "packages/auto/better-layout.zip",
-          "sha256": "614acb44ce27d20cf675246b5053c242c186d0f4fb12f03df0703c7a057fcfee",
-          "commit": "11716cbfdc8b32932b43e774bc6baecd8e491512"
+          "sha256": "77e9db93353a78de7acb161949b9f244b2526602ceef7ae3501b0993528989ab",
+          "commit": "f85821f92cb2b81434c92fee987f01ac00a0fd81"
         }
       }
     },
@@ -577,17 +577,17 @@
         "en": "Design restrained hover and entrance motion for these cards and buttons.",
         "zh": "给这组卡片和按钮设计一套克制的悬停与进入动效。"
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "source": {
         "repo": "jakubkrehel/skills",
-        "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+        "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
         "path": "skills/better-motion/SKILL.md",
-        "sha256": "cb2da9e1ad468e2c3c80ec8070c0c3d1ecddd585834418cf0b45cc49e8dc82c3",
+        "sha256": "9a8057a10f43feea51acb720122d8c4100c922ede0a65fd8ed966c931a5e4c3c",
         "archive": {
           "repo": "wac81/mini-harness-plugins",
           "path": "packages/auto/better-motion.zip",
-          "sha256": "2534bdba1162fc5970b91814fd366498137c29dc3c60fce050043ded7a7b41bb",
-          "commit": "b8e557cffab0251c2174618ca26c95ce31969d68"
+          "sha256": "eb01386b88f278ee1d39ee2d0811c4187c6a09492cf83f2c043a8ac3662159f8",
+          "commit": "f85821f92cb2b81434c92fee987f01ac00a0fd81"
         }
       }
     },
@@ -608,17 +608,17 @@
         "en": "Check this page's type scale, line height and Chinese line breaking.",
         "zh": "检查这个页面的字号阶梯、行高和中文换行。"
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "source": {
         "repo": "jakubkrehel/skills",
-        "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+        "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
         "path": "skills/better-typography/SKILL.md",
         "sha256": "b3ce4facc8a774baa5b456d1f1958e91bf4b12e489789ea4308a25dcdc9bf2b4",
         "archive": {
           "repo": "wac81/mini-harness-plugins",
           "path": "packages/auto/better-typography.zip",
-          "sha256": "fd5809ef1123c3da7df602e83bc6d49fe7c5871fae98baaeaca9ef8030df5a86",
-          "commit": "b8e557cffab0251c2174618ca26c95ce31969d68"
+          "sha256": "421708ba9efe2e098a5c967e219f38f0a92e830a9239b804b597cbc66cce0601",
+          "commit": "f85821f92cb2b81434c92fee987f01ac00a0fd81"
         }
       }
     },
@@ -639,17 +639,17 @@
         "en": "Polish these cards' radii, shadows and icon alignment.",
         "zh": "打磨这组卡片的圆角、阴影和图标对齐。"
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "source": {
         "repo": "jakubkrehel/skills",
-        "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+        "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
         "path": "skills/better-ui/SKILL.md",
         "sha256": "6e1d613ee9f8fd03cbfb9eb321252855779e88cff2c941e18f84b31f35faaff1",
         "archive": {
           "repo": "wac81/mini-harness-plugins",
           "path": "packages/auto/better-ui.zip",
-          "sha256": "f2b6a263aa88d7a358e5092838e100af59cfcc8ab3f0e2d0358e8419cbaaef45",
-          "commit": "b8e557cffab0251c2174618ca26c95ce31969d68"
+          "sha256": "90c39259b0e06b498655891ec9d234893f84024329eae8fcd80258ae5b93fb19",
+          "commit": "f85821f92cb2b81434c92fee987f01ac00a0fd81"
         }
       }
     },
@@ -670,17 +670,17 @@
         "en": "Review the UI changes on this branch and report only what this change introduced or regressed.",
         "zh": "审查当前分支的 UI 改动，只报告这次改动引入或加重的问题。"
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "source": {
         "repo": "jakubkrehel/skills",
-        "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+        "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
         "path": "skills/interface-review/SKILL.md",
-        "sha256": "57dbc1dae8b3386a4dbd8ff8b359af255af4b9d3abea905a8959544a10b8efea",
+        "sha256": "51d38e6a44a6580db709d76c15ffe496539a6456c53318167f4198e43d42ed15",
         "archive": {
           "repo": "wac81/mini-harness-plugins",
           "path": "packages/auto/interface-review.zip",
-          "sha256": "3da7dfc035748758bef397edb986c411a41da63df12fe8bd06a07db8832426fb",
-          "commit": "b8e557cffab0251c2174618ca26c95ce31969d68"
+          "sha256": "252d1965120414924ad0ba98da1d4227bb846753b82cce2765ba9ee76c695f3b",
+          "commit": "f85821f92cb2b81434c92fee987f01ac00a0fd81"
         }
       }
     },
@@ -701,17 +701,17 @@
         "en": "Turn this order flow into a publication-quality sequence diagram as an HTML file.",
         "zh": "把这段订单流程画成一张出版级时序图，输出 HTML。"
       },
-      "version": "1.0.6",
+      "version": "1.0.7",
       "source": {
         "repo": "cathrynlavery/diagram-design",
-        "commit": "00d7c9184b119eb91205d659e19917bd97c5720e",
+        "commit": "5c01ee58424cbf82dde0a90da8b58aa044f739cd",
         "path": "skills/diagram-design/SKILL.md",
-        "sha256": "f92e25cd56300bf51767b83190b727dc20f4a6d57e90417ce7740c80430dbd41",
+        "sha256": "b765522a37bb66bc6024f8ce83fd10989898984c150fdbaad6da5bce267633a4",
         "archive": {
           "repo": "wac81/mini-harness-plugins",
           "path": "packages/auto/diagram-design.zip",
-          "sha256": "d420bdbe57e70c9014b34d34b0855d3936f9794bce4b655c2df141737e6c3ba2",
-          "commit": "34468d9255f761d08b859ed5cd43803bc80ada53"
+          "sha256": "25a0bfd5a540aa96a906e79b20cfaeb541f11f49659f211acacbf8ec0cd9ebb9",
+          "commit": "f85821f92cb2b81434c92fee987f01ac00a0fd81"
         }
       }
     },
