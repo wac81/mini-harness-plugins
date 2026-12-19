@@ -3,7 +3,7 @@
   "plugins": [
     {
       "id": "last30days",
-      "version": "4.10.0",
+      "version": "5.0.1",
       "category": "research",
       "author": "Matt Van Horn",
       "license": "MIT",
@@ -21,14 +21,14 @@
       },
       "source": {
         "repo": "mvanhorn/last30days-skill",
-        "commit": "392dc4f4fb2b1a7ff8286b4481f17276a07f262b",
+        "commit": "38a6cfb52081aa77c3bf9264cc254bc959d3903a",
         "path": "skills/last30days/SKILL.md",
-        "sha256": "3b658c1e61a30841b83cf592c83d05f16eb6cdcc0408ab73c0a63aeaa8541334",
+        "sha256": "1c2214251d4768b7dfca135f08293b188d42926199508156138ead0e65b138bd",
         "archive": {
           "repo": "wac81/mini-harness-plugins",
           "path": "packages/auto/last30days.zip",
-          "sha256": "1d55e8aa39ef01a532e9d875978c1c1800799ec119c03f69be2c90dc2c0859a4",
-          "commit": "6889584a4859a0d19ac882a9a643b2ef84a3cc16"
+          "sha256": "a092ff00018a92a5d36a1fe1f594c849d30e2baea4da47d9f21d528d822bfc1e",
+          "commit": "27ffff15062aaae2ae00059fddfb5b5295bf2a18"
         }
       }
     },
@@ -701,17 +701,17 @@
         "en": "Turn this order flow into a publication-quality sequence diagram as an HTML file.",
         "zh": "把这段订单流程画成一张出版级时序图，输出 HTML。"
       },
-      "version": "1.0.10",
+      "version": "1.0.11",
       "source": {
         "repo": "cathrynlavery/diagram-design",
-        "commit": "f2013f5efdaedc65706aaf4fecedce7687c1223e",
+        "commit": "ff5f21a83c6d9376c111024d0fa8f375c01627fd",
         "path": "skills/diagram-design/SKILL.md",
-        "sha256": "a1452a9787ee4e0eb90ab4969a4a71bfc5c2f9076432f4537e0ff4e5f4aeeab1",
+        "sha256": "e5e7b211b195414f07b844d00b540ab50b2d759b4dbae50d1c71efe9005cd0d8",
         "archive": {
           "repo": "wac81/mini-harness-plugins",
           "path": "packages/auto/diagram-design.zip",
-          "sha256": "53520a9efc171898be2b02adca7e1a892c91be6bf841b0ef6be5daee7e24f0df",
-          "commit": "42cb4a5be098eff7a52eacbc048aef8e1c61eeb4"
+          "sha256": "3a7f7c2d75998446db39f24847b28b663ed48ca2eb8595b08bb17de2c6cf21b8",
+          "commit": "27ffff15062aaae2ae00059fddfb5b5295bf2a18"
         }
       }
     },
