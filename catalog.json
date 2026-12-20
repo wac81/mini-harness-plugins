@@ -3,7 +3,7 @@
   "plugins": [
     {
       "id": "last30days",
-      "version": "5.0.1",
+      "version": "5.1.0",
       "category": "research",
       "author": "Matt Van Horn",
       "license": "MIT",
@@ -21,14 +21,14 @@
       },
       "source": {
         "repo": "mvanhorn/last30days-skill",
-        "commit": "38a6cfb52081aa77c3bf9264cc254bc959d3903a",
+        "commit": "c947908e14d51f2c1b6232281ca857d97718cb2d",
         "path": "skills/last30days/SKILL.md",
-        "sha256": "1c2214251d4768b7dfca135f08293b188d42926199508156138ead0e65b138bd",
+        "sha256": "41f4661fe905eff55d0111cc07f6a947201cc3fa5674a6b4a36986bbf215b01c",
         "archive": {
           "repo": "wac81/mini-harness-plugins",
           "path": "packages/auto/last30days.zip",
-          "sha256": "a092ff00018a92a5d36a1fe1f594c849d30e2baea4da47d9f21d528d822bfc1e",
-          "commit": "27ffff15062aaae2ae00059fddfb5b5295bf2a18"
+          "sha256": "f07097b6ab40b55366fc69f94f7e5942d47de579c6ee2a648c1ea54a649ab98a",
+          "commit": "25184cc690b93549c6397e2c784c27034831eea4"
         }
       }
     },
