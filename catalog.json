@@ -453,17 +453,17 @@
         "en": "Review this form's keyboard flow and screen-reader output, citing the WCAG criteria it breaks.",
         "zh": "审查这个表单的键盘操作和屏幕阅读器体验，按 WCAG 条款列出问题。"
       },
-      "version": "1.0.2",
+      "version": "1.0.3",
       "source": {
         "repo": "jakubkrehel/skills",
-        "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+        "commit": "0c1a63218beb7600046ab5e8b5bd6b6518468a36",
         "path": "skills/better-accessibility/SKILL.md",
-        "sha256": "61e2d7a619c3f9dcc8377fff0b7a4052e96e9e1307b75af0343f6da6105a2602",
+        "sha256": "45b6360a490d724077d475be4d8fd0ada3b778396fd591a5e7b6834a70b26cef",
         "archive": {
           "repo": "wac81/mini-harness-plugins",
           "path": "packages/auto/better-accessibility.zip",
-          "sha256": "8846d5510594efa087e3d1cd52987cff96d02e22cd72aa2827bd4db70ebdd3b6",
-          "commit": "f85821f92cb2b81434c92fee987f01ac00a0fd81"
+          "sha256": "3036d55c3570a52fa3073b2ec225e9dd37aadccb603fc497825081232c761954",
+          "commit": "c685514745bc15abb4a1dd9de8da123e76d7157c"
         }
       }
     },
@@ -546,17 +546,17 @@
         "en": "Check this page's grouping, spacing rhythm, alignment and responsive behavior.",
         "zh": "检查这个页面的分组、间距节奏、对齐和响应式表现。"
       },
-      "version": "1.0.2",
+      "version": "1.0.3",
       "source": {
         "repo": "jakubkrehel/skills",
-        "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+        "commit": "0c1a63218beb7600046ab5e8b5bd6b6518468a36",
         "path": "skills/better-layout/SKILL.md",
-        "sha256": "1678ef28c62e5d915fc216f318d629ca48cc213be24e3adad0a56ce25625506e",
+        "sha256": "9b6f84505100aa7d1273a8022a4f50480e348869d37f8e00a513110bf62e7162",
         "archive": {
           "repo": "wac81/mini-harness-plugins",
           "path": "packages/auto/better-layout.zip",
-          "sha256": "77e9db93353a78de7acb161949b9f244b2526602ceef7ae3501b0993528989ab",
-          "commit": "f85821f92cb2b81434c92fee987f01ac00a0fd81"
+          "sha256": "22134f1781d7fdb1825da10378ea402f27c3af76aa1f2e5cc0e1aef65bcc41f9",
+          "commit": "c685514745bc15abb4a1dd9de8da123e76d7157c"
         }
       }
     },
@@ -608,17 +608,17 @@
         "en": "Check this page's type scale, line height and Chinese line breaking.",
         "zh": "检查这个页面的字号阶梯、行高和中文换行。"
       },
-      "version": "1.0.1",
+      "version": "1.0.2",
       "source": {
         "repo": "jakubkrehel/skills",
-        "commit": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
+        "commit": "0c1a63218beb7600046ab5e8b5bd6b6518468a36",
         "path": "skills/better-typography/SKILL.md",
         "sha256": "b3ce4facc8a774baa5b456d1f1958e91bf4b12e489789ea4308a25dcdc9bf2b4",
         "archive": {
           "repo": "wac81/mini-harness-plugins",
           "path": "packages/auto/better-typography.zip",
-          "sha256": "421708ba9efe2e098a5c967e219f38f0a92e830a9239b804b597cbc66cce0601",
-          "commit": "f85821f92cb2b81434c92fee987f01ac00a0fd81"
+          "sha256": "df7db61f181c427d971302e28987457f895a4757e94a3f29c32aac7affcfbecd",
+          "commit": "c685514745bc15abb4a1dd9de8da123e76d7157c"
         }
       }
     },
@@ -701,17 +701,17 @@
         "en": "Turn this order flow into a publication-quality sequence diagram as an HTML file.",
         "zh": "把这段订单流程画成一张出版级时序图，输出 HTML。"
       },
-      "version": "1.0.13",
+      "version": "1.0.14",
       "source": {
         "repo": "cathrynlavery/diagram-design",
-        "commit": "aadb0331b392a43329d6bae45f5976e22a519a24",
+        "commit": "987b52658a9dd4f1677a9fdd44c26c41d259bda4",
         "path": "skills/diagram-design/SKILL.md",
         "sha256": "c5e94d433537e76f84a38e465fd499732e1e96e3841a7434995479b0e744ab87",
         "archive": {
           "repo": "wac81/mini-harness-plugins",
           "path": "packages/auto/diagram-design.zip",
-          "sha256": "f317aaa2eb22c9705c4c274e67ac6c98f31aa27f2ae2670a00207481f1588747",
-          "commit": "a41f42fb470983440437d7b88cd00ba4bb054d97"
+          "sha256": "a01095a50bcd781b53e4d34073ff7e287144d1f339ee77a21db464cc5378bd93",
+          "commit": "c685514745bc15abb4a1dd9de8da123e76d7157c"
         }
       }
     },
