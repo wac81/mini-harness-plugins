@@ -701,17 +701,17 @@
         "en": "Turn this order flow into a publication-quality sequence diagram as an HTML file.",
         "zh": "把这段订单流程画成一张出版级时序图，输出 HTML。"
       },
-      "version": "1.0.17",
+      "version": "1.0.18",
       "source": {
         "repo": "cathrynlavery/diagram-design",
-        "commit": "faa9d4fdd6a57736fa5061c33e97e0e6ce86b16f",
+        "commit": "d11bed3ec1e1da14d7c35999b493090a4f28f69a",
         "path": "skills/diagram-design/SKILL.md",
-        "sha256": "b42a932bf69e629e763dfa15a62b5f44d006aed96ec6fff994c21f5e14827c55",
+        "sha256": "caa1ef06a03aa082fc91a0ec1ab76f28969d6d26bba5aaa53cef54fa7ce80f89",
         "archive": {
           "repo": "wac81/mini-harness-plugins",
           "path": "packages/auto/diagram-design.zip",
-          "sha256": "f801c6dd30e9a9d15f957cb7cf7f2b377ef8e6d329ab5211a5b9c22727a66622",
-          "commit": "d3a4a1ce53372a11d9246eba7dc98af661af2cb1"
+          "sha256": "8f68b3d56b6d74aba5334cba14ffb15190dcd608fa9220d39eb94b0c38894bc6",
+          "commit": "87438c23eabb2df3e0007e35172cad8a096b87d3"
         }
       }
     },
